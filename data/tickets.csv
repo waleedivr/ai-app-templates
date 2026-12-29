@@ -1,0 +1,9 @@
+ticket_id,channel,customer,message
+T-1001,email,Sara,"I was charged twice for order ORD-5521, please refund the duplicate payment."
+T-1002,whatsapp,Omar,"Where is my shipment? The tracking has not moved since Sunday."
+T-1003,email,Nada,"The mobile app crashes every time I try to log in with my email."
+T-1004,phone,Hassan,"I want to cancel my subscription before the next renewal."
+T-1005,email,Mona,"Can you send a VAT invoice for invoice INV-2291?"
+T-1006,whatsapp,Youssef,"The charger stopped working after two weeks, is it covered by warranty?"
+T-1007,email,Laila,"How long does delivery take inside Cairo?"
+T-1008,email,Karim,"I need to change the delivery address on order ORD-5590."
