@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-app-templates"
+version = "0.1.0"
+description = "Four working AI app templates: chatbot, RAG, classification and extraction, offline by default."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Waleed Abd El Maqsoud" }]
+keywords = ["llm", "rag", "chatbot", "templates", "openai", "anthropic"]
+dependencies = []
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.30"]
+
+[project.scripts]
+ai-app-templates = "apptemplates.cli:main"
+
+[tool.setuptools]
+packages = ["apptemplates"]
